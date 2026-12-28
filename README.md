@@ -1,3 +1,8 @@
+# Animation kits and episodes
+
+- [The Silent Relay production kit](./kit/) includes the latest 3D renderer, final bell handoffs, editable dialogue, audio tracks and build instructions.
+- [Northern Road Motion Kit](./northern-road/) contains the original editor and The Late Fee project, with ZIP assembly instructions.
+
 # The Silent Relay
 
 Gold Ship promises Team Spica a dessert buffet if they can run a relay without ringing a bell. Teio barely makes it off the starting line.

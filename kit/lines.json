@@ -1,0 +1,835 @@
+[
+    {
+        "i": 0,
+        "k": "T",
+        "t": "I just broke the school record! Did anybody get my time?",
+        "a": 0.55,
+        "b": 4.55
+    },
+    {
+        "i": 1,
+        "k": "M",
+        "t": "I did. Unfortunately, I was timing the egg.",
+        "a": 0.55,
+        "b": 3.55
+    },
+    {
+        "i": 2,
+        "k": "S",
+        "t": "Is it ready?",
+        "a": 0.55,
+        "b": 1.95
+    },
+    {
+        "i": 3,
+        "k": "M",
+        "t": "Another minute.",
+        "a": 4.3,
+        "b": 5.3
+    },
+    {
+        "i": 4,
+        "k": "G",
+        "t": "Perfect. Enough time for the most prestigious race of your lives.",
+        "a": 0.55,
+        "b": 4.35
+    },
+    {
+        "i": 5,
+        "k": "T",
+        "t": "Oh, please tell me there's a trophy.",
+        "a": 5.3,
+        "b": 8
+    },
+    {
+        "i": 6,
+        "k": "G",
+        "t": "Better. Four tickets to the all-you-can-eat dessert buffet.",
+        "a": 5.1,
+        "b": 8
+    },
+    {
+        "i": 7,
+        "k": "S",
+        "t": "Four tickets? There are four of us!",
+        "a": 2.7,
+        "b": 5.5
+    },
+    {
+        "i": 8,
+        "k": "M",
+        "t": "Hand them over. We've all won. Lovely race.",
+        "a": 6.05,
+        "b": 8.95
+    },
+    {
+        "i": 9,
+        "k": "G",
+        "t": "Ah, but the restaurant has a strict dress code.",
+        "a": 8.75,
+        "b": 12.05
+    },
+    {
+        "i": 10,
+        "k": "T",
+        "t": "What's wrong with what I'm wearing?",
+        "a": 8.75,
+        "b": 11.15
+    },
+    {
+        "i": 11,
+        "k": "G",
+        "t": "You have to wear this little bell.",
+        "a": 12.8,
+        "b": 15.4
+    },
+    {
+        "i": 12,
+        "k": "M",
+        "t": "Gold Ship. Why is there a bell on a stick?",
+        "a": 9.7,
+        "b": 13.3
+    },
+    {
+        "i": 13,
+        "k": "G",
+        "t": "Because the bell kept falling off the fork.",
+        "a": 16.15,
+        "b": 19.05
+    },
+    {
+        "i": 14,
+        "k": "S",
+        "t": "Can we skip to the part with the buffet?",
+        "a": 6.25,
+        "b": 9.55
+    },
+    {
+        "i": 15,
+        "k": "G",
+        "t": "One lap. Four runners. Pass the bell at every corner.",
+        "a": 19.8,
+        "b": 23.3
+    },
+    {
+        "i": 16,
+        "k": "G",
+        "t": "If it rings even once, you all start over.",
+        "a": 24.05,
+        "b": 27.35
+    },
+    {
+        "i": 17,
+        "k": "T",
+        "t": "That's it? I could do that in my sleep.",
+        "a": 11.9,
+        "b": 15.2
+    },
+    {
+        "i": 18,
+        "k": "M",
+        "t": "Excellent. You're up first.",
+        "a": 14.05,
+        "b": 15.65
+    },
+    {
+        "i": 19,
+        "k": "T",
+        "t": "Watch closely. You're about to see a very quiet blur.",
+        "a": 15.95,
+        "b": 19.45
+    },
+    {
+        "i": 20,
+        "k": "G",
+        "t": "On your marks. Get set.",
+        "a": 28.1,
+        "b": 30
+    },
+    {
+        "i": 21,
+        "k": "T",
+        "t": "I know! I know! I'm going!",
+        "a": 20.2,
+        "b": 22.8
+    },
+    {
+        "i": 22,
+        "k": "G",
+        "t": "And we're back.",
+        "a": 30.75,
+        "b": 32.05
+    },
+    {
+        "i": 23,
+        "k": "T",
+        "t": "That's a faulty bell. It rang before I even moved!",
+        "a": 23.55,
+        "b": 27.15
+    },
+    {
+        "i": 24,
+        "k": "M",
+        "t": "You shook it at me when you said, watch closely.",
+        "a": 16.4,
+        "b": 20
+    },
+    {
+        "i": 25,
+        "k": "S",
+        "t": "Maybe take smaller steps? Like this. Tiny little steps.",
+        "a": 10.3,
+        "b": 13.6
+    },
+    {
+        "i": 26,
+        "k": "T",
+        "t": "I have a reputation. People come here to see me fly.",
+        "a": 27.9,
+        "b": 31.7
+    },
+    {
+        "i": 27,
+        "k": "G",
+        "t": "Right now they're watching you lose to a doorbell.",
+        "a": 32.8,
+        "b": 36
+    },
+    {
+        "i": 28,
+        "k": "T",
+        "t": "Fine. Tiny little steps. Happy?",
+        "a": 32.45,
+        "b": 34.45
+    },
+    {
+        "i": 29,
+        "k": "M",
+        "t": "Relax your shoulders. Breathe. That's it.",
+        "a": 20.75,
+        "b": 23.05
+    },
+    {
+        "i": 30,
+        "k": "T",
+        "t": "Hey, I'm doing it! I'm actually doing it!",
+        "a": 35.2,
+        "b": 38.4
+    },
+    {
+        "i": 31,
+        "k": "S",
+        "t": "Over here! Pass it to me!",
+        "a": 14.35,
+        "b": 16.85
+    },
+    {
+        "i": 32,
+        "k": "T",
+        "t": "Got it?",
+        "a": 39.15,
+        "b": 40.25
+    },
+    {
+        "i": 33,
+        "k": "S",
+        "t": "Got it!",
+        "a": 17.6,
+        "b": 18.7
+    },
+    {
+        "i": 34,
+        "k": "T",
+        "t": "Yes!",
+        "a": 41,
+        "b": 41.8
+    },
+    {
+        "i": 35,
+        "k": "M",
+        "t": "Why did you high five the hand with the bell in it?",
+        "a": 23.8,
+        "b": 28.1
+    },
+    {
+        "i": 36,
+        "k": "S",
+        "t": "It was the hand that was up.",
+        "a": 19.45,
+        "b": 22.05
+    },
+    {
+        "i": 37,
+        "k": "G",
+        "t": "Attempt number three. We've made it a quarter of the way.",
+        "a": 36.75,
+        "b": 40.55
+    },
+    {
+        "i": 38,
+        "k": "S",
+        "t": "Can I go first this time? I have a system.",
+        "a": 22.8,
+        "b": 26.4
+    },
+    {
+        "i": 39,
+        "k": "T",
+        "t": "Is your system to stare at it until it gets uncomfortable?",
+        "a": 42.55,
+        "b": 46.45
+    },
+    {
+        "i": 40,
+        "k": "S",
+        "t": "No. Back home, I carried soup to my mom across a bumpy field.",
+        "a": 27.15,
+        "b": 31.75
+    },
+    {
+        "i": 41,
+        "k": "S",
+        "t": "You keep your eyes on the horizon. Let your knees do the work.",
+        "a": 32.5,
+        "b": 37
+    },
+    {
+        "i": 42,
+        "k": "M",
+        "t": "Oh. That's actually rather graceful.",
+        "a": 28.85,
+        "b": 30.75
+    },
+    {
+        "i": 43,
+        "k": "T",
+        "t": "She's nearly there. Nobody distract her.",
+        "a": 47.2,
+        "b": 49.5
+    },
+    {
+        "i": 44,
+        "k": "G",
+        "t": "Today's specials include strawberry parfait, custard pudding...",
+        "a": 41.3,
+        "b": 44
+    },
+    {
+        "i": 45,
+        "k": "S",
+        "t": "Pudding?",
+        "a": 37.75,
+        "b": 38.55
+    },
+    {
+        "i": 46,
+        "k": "T",
+        "t": "Why would you do that?!",
+        "a": 50.25,
+        "b": 52.35
+    },
+    {
+        "i": 47,
+        "k": "G",
+        "t": "Just checking the suspension.",
+        "a": 44.75,
+        "b": 46.35
+    },
+    {
+        "i": 48,
+        "k": "S",
+        "t": "You said custard pudding. With the little burnt sugar hat?",
+        "a": 39.3,
+        "b": 42.9
+    },
+    {
+        "i": 49,
+        "k": "M",
+        "t": "Special Week. Look at me. There is no pudding.",
+        "a": 31.5,
+        "b": 34.7
+    },
+    {
+        "i": 50,
+        "k": "S",
+        "t": "That's a horrible thing to say to somebody.",
+        "a": 43.65,
+        "b": 46.55
+    },
+    {
+        "i": 51,
+        "k": "M",
+        "t": "Give me the bell. I shall demonstrate proper deportment.",
+        "a": 35.45,
+        "b": 38.65
+    },
+    {
+        "i": 52,
+        "k": "G",
+        "t": "Ladies and gentlemen, the pride of the Mejiro family.",
+        "a": 47.1,
+        "b": 50.4
+    },
+    {
+        "i": 53,
+        "k": "T",
+        "t": "She's walking like there's a book balanced on her head.",
+        "a": 53.1,
+        "b": 56.6
+    },
+    {
+        "i": 54,
+        "k": "M",
+        "t": "There were six. And my grandmother used to turn the pages.",
+        "a": 39.4,
+        "b": 43.2
+    },
+    {
+        "i": 55,
+        "k": "S",
+        "t": "Wow. Did you ever drop one?",
+        "a": 47.3,
+        "b": 49.7
+    },
+    {
+        "i": 56,
+        "k": "M",
+        "t": "Once. I finished the chapter on the floor.",
+        "a": 43.95,
+        "b": 46.85
+    },
+    {
+        "i": 57,
+        "k": "T",
+        "t": "Okay, my turn. Keep your hand still.",
+        "a": 57.35,
+        "b": 60.05
+    },
+    {
+        "i": 58,
+        "k": "M",
+        "t": "Slowly. Slowly. Now slide your fingers underneath mine.",
+        "a": 47.6,
+        "b": 50.5
+    },
+    {
+        "i": 59,
+        "k": "T",
+        "t": "There! Clean handoff! No high fives!",
+        "a": 60.8,
+        "b": 63.4
+    },
+    {
+        "i": 60,
+        "k": "S",
+        "t": "Wait. Where's Gold Ship?",
+        "a": 50.45,
+        "b": 52.15
+    },
+    {
+        "i": 61,
+        "k": "G",
+        "t": "Welcome to the halfway refreshment stand! What can I get you?",
+        "a": 51.15,
+        "b": 55.15
+    },
+    {
+        "i": 62,
+        "k": "M",
+        "t": "You can get out here and run your leg.",
+        "a": 51.25,
+        "b": 54.45
+    },
+    {
+        "i": 63,
+        "k": "G",
+        "t": "Can't. I'm working. Terrible boss. Never gives me a break.",
+        "a": 55.9,
+        "b": 59.4
+    },
+    {
+        "i": 64,
+        "k": "T",
+        "t": "You made up this whole race just to sit out of practice!",
+        "a": 64.15,
+        "b": 68.45
+    },
+    {
+        "i": 65,
+        "k": "G",
+        "t": "That's a serious accusation. Can you prove it?",
+        "a": 60.15,
+        "b": 63.15
+    },
+    {
+        "i": 66,
+        "k": "S",
+        "t": "Well, the tickets are sticking out of your hat.",
+        "a": 52.9,
+        "b": 56.2
+    },
+    {
+        "i": 67,
+        "k": "M",
+        "t": "May I see one of those, please?",
+        "a": 55.2,
+        "b": 58
+    },
+    {
+        "i": 68,
+        "k": "G",
+        "t": "Sure. Read the big print. The little print is mostly decorative.",
+        "a": 63.9,
+        "b": 67.7
+    },
+    {
+        "i": 69,
+        "k": "M",
+        "t": "Free dessert buffet. Valid today. Admission for four.",
+        "a": 58.75,
+        "b": 61.65
+    },
+    {
+        "i": 70,
+        "k": "T",
+        "t": "So far, so good.",
+        "a": 69.2,
+        "b": 70.9
+    },
+    {
+        "i": 71,
+        "k": "M",
+        "t": "Doors close at four o'clock. Gold Ship, what time is it?",
+        "a": 62.4,
+        "b": 66.4
+    },
+    {
+        "i": 72,
+        "k": "G",
+        "t": "Depends. Are we counting the minutes after four?",
+        "a": 68.45,
+        "b": 71.45
+    },
+    {
+        "i": 73,
+        "k": "S",
+        "t": "WHAT?!",
+        "a": 56.95,
+        "b": 57.85
+    },
+    {
+        "i": 74,
+        "k": "G",
+        "t": "Kidding! Three fifty eight. We have two whole minutes.",
+        "a": 72.2,
+        "b": 75.5
+    },
+    {
+        "i": 75,
+        "k": "T",
+        "t": "The restaurant's on the other side of the track!",
+        "a": 71.65,
+        "b": 74.95
+    },
+    {
+        "i": 76,
+        "k": "M",
+        "t": "Forget the relay. Everybody run!",
+        "a": 67.15,
+        "b": 69.15
+    },
+    {
+        "i": 77,
+        "k": "G",
+        "t": "But the bell!",
+        "a": 76.25,
+        "b": 77.65
+    },
+    {
+        "i": 78,
+        "k": "S",
+        "t": "I'll take it!",
+        "a": 58.6,
+        "b": 60
+    },
+    {
+        "i": 79,
+        "k": "T",
+        "t": "Come on! Cut across the infield!",
+        "a": 75.7,
+        "b": 78.2
+    },
+    {
+        "i": 80,
+        "k": "G",
+        "t": "I've never seen anyone take a corner that fast!",
+        "a": 78.4,
+        "b": 81.7
+    },
+    {
+        "i": 81,
+        "k": "M",
+        "t": "Special Week! You can put the bell down now!",
+        "a": 69.9,
+        "b": 73.3
+    },
+    {
+        "i": 82,
+        "k": "S",
+        "t": "I can't! My fingers are stuck!",
+        "a": 60.75,
+        "b": 63.25
+    },
+    {
+        "i": 83,
+        "k": "T",
+        "t": "How are you running that fast without making a sound?",
+        "a": 78.95,
+        "b": 82.55
+    },
+    {
+        "i": 84,
+        "k": "S",
+        "t": "I'm thinking about soup!",
+        "a": 64,
+        "b": 65.7
+    },
+    {
+        "i": 85,
+        "k": "G",
+        "t": "Thirty seconds! There's the door!",
+        "a": 82.45,
+        "b": 84.55
+    },
+    {
+        "i": 86,
+        "k": "M",
+        "t": "Go on ahead! Hold it open for us!",
+        "a": 74.05,
+        "b": 77.15
+    },
+    {
+        "i": 87,
+        "k": "T",
+        "t": "We're here! We made it!",
+        "a": 83.3,
+        "b": 85.4
+    },
+    {
+        "i": 88,
+        "k": "S",
+        "t": "Hello? Is anybody here?",
+        "a": 66.45,
+        "b": 68.25
+    },
+    {
+        "i": 89,
+        "k": "M",
+        "t": "There's a little sign by the entrance.",
+        "a": 77.9,
+        "b": 80.5
+    },
+    {
+        "i": 90,
+        "k": "T",
+        "t": "Please ring bell for service.",
+        "a": 86.15,
+        "b": 88.05
+    },
+    {
+        "i": 91,
+        "k": "G",
+        "t": "Well? Go on, then.",
+        "a": 85.3,
+        "b": 87.1
+    },
+    {
+        "i": 92,
+        "k": "S",
+        "t": "I'm trying!",
+        "a": 69,
+        "b": 70.1
+    },
+    {
+        "i": 93,
+        "k": "T",
+        "t": "Give it here! How hard can it be?",
+        "a": 88.8,
+        "b": 91.9
+    },
+    {
+        "i": 94,
+        "k": "M",
+        "t": "It was working perfectly a minute ago.",
+        "a": 81.25,
+        "b": 83.85
+    },
+    {
+        "i": 95,
+        "k": "G",
+        "t": "Hang on. Where's the little metal thing that goes inside?",
+        "a": 87.85,
+        "b": 91.45
+    },
+    {
+        "i": 96,
+        "k": "S",
+        "t": "Oh. That fell out by the refreshment stand.",
+        "a": 70.85,
+        "b": 73.75
+    },
+    {
+        "i": 97,
+        "k": "T",
+        "t": "You mean we just sprinted half a lap with an empty bell?",
+        "a": 92.65,
+        "b": 96.95
+    },
+    {
+        "i": 98,
+        "k": "M",
+        "t": "It's three fifty nine and fifty six seconds.",
+        "a": 84.6,
+        "b": 87.5
+    },
+    {
+        "i": 99,
+        "k": "G",
+        "t": "Stand back. I speak fluent doorbell.",
+        "a": 92.2,
+        "b": 94.5
+    },
+    {
+        "i": 100,
+        "k": "G",
+        "t": "DING DING DING!",
+        "a": 95.25,
+        "b": 96.65
+    },
+    {
+        "i": 101,
+        "k": "S",
+        "t": "They're opening the doors!",
+        "a": 74.5,
+        "b": 76.2
+    },
+    {
+        "i": 102,
+        "k": "T",
+        "t": "I can't believe that worked.",
+        "a": 97.7,
+        "b": 99.6
+    },
+    {
+        "i": 103,
+        "k": "M",
+        "t": "Four bowls of pudding, please. And a pot of tea.",
+        "a": 88.25,
+        "b": 91.85
+    },
+    {
+        "i": 104,
+        "k": "G",
+        "t": "See? A perfectly executed team building exercise.",
+        "a": 97.4,
+        "b": 100.1
+    },
+    {
+        "i": 105,
+        "k": "S",
+        "t": "Um, Gold Ship? There's something on the back of the ticket.",
+        "a": 76.95,
+        "b": 80.95
+    },
+    {
+        "i": 106,
+        "k": "G",
+        "t": "What's it say?",
+        "a": 100.85,
+        "b": 102.25
+    },
+    {
+        "i": 107,
+        "k": "S",
+        "t": "Free dessert with the purchase of four adult dinners.",
+        "a": 81.7,
+        "b": 84.9
+    },
+    {
+        "i": 108,
+        "k": "M",
+        "t": "How much money have you got?",
+        "a": 92.6,
+        "b": 95
+    },
+    {
+        "i": 109,
+        "k": "G",
+        "t": "Does anyone here like washing dishes?",
+        "a": 103,
+        "b": 105.4
+    },
+    {
+        "i": 110,
+        "k": "T",
+        "t": "Gold Ship. I'll give you a five second head start.",
+        "a": 100.35,
+        "b": 103.85
+    },
+    {
+        "i": 111,
+        "k": "G",
+        "t": "Oh, come on. You're not really going to chase me over pudding.",
+        "a": 106.15,
+        "b": 110.45
+    },
+    {
+        "i": 112,
+        "k": "S",
+        "t": "Four.",
+        "a": 85.65,
+        "b": 86.35
+    },
+    {
+        "i": 113,
+        "k": "G",
+        "t": "You skipped five!",
+        "a": 111.2,
+        "b": 112.6
+    },
+    {
+        "i": 114,
+        "k": "M",
+        "t": "Three.",
+        "a": 95.75,
+        "b": 96.45
+    },
+    {
+        "i": 115,
+        "k": "G",
+        "t": "Wait! I can explain!",
+        "a": 113.35,
+        "b": 115.15
+    },
+    {
+        "i": 116,
+        "k": "T",
+        "t": "Two!",
+        "a": 104.6,
+        "b": 105.4
+    },
+    {
+        "i": 117,
+        "k": "S",
+        "t": "One!",
+        "a": 87.1,
+        "b": 87.9
+    },
+    {
+        "i": 118,
+        "k": "G",
+        "t": "I should've timed the egg!",
+        "a": 115.9,
+        "b": 117.9
+    }
+]
