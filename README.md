@@ -1,5 +1,11 @@
 # Photo Finish
 
+**[Download the revised 1080p video](./Photo-Finish-LipSync.mp4?raw=true)** · 12.2 MB
+
+This cut adds speech-driven mouth animation to the original footage. The audio, captions and timing are unchanged.
+
+## Previous cut
+
 [Download the 1080p MP4](./Photo-Finish.mp4?raw=true) · 12.2 MB
 
 Gold Ship offers the last slice of McQueen’s birthday cake to the winner of a race between Tokai Teio and Special Week. Then someone asks to see the finish-line photo.
