@@ -1,0 +1,24 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Coach 17 · Street Level</title>
+<style>body{max-width:960px;margin:5vh auto;background:#132025;color:#f9edd7;font:18px/1.45 system-ui;padding:0 4%}h1{font:700 38px Courier,monospace;letter-spacing:-2px}video{width:100%;aspect-ratio:16/9;background:black}a,button{font:inherit;color:#fcbe60}button{border:1px solid #fcbe60;background:transparent;padding:8px 13px;cursor:pointer}#status{min-height:32px}input{max-width:100%}</style>
+<h1>Coach 17 · Street Level</h1>
+<p>Select all 29 files in the <b>parts</b> folder. Playback stays on your device.</p>
+<input id="pick" type="file" multiple><p id="status" aria-live="polite">20 minutes · Stereo · 720p</p>
+<video id="film" controls playsinline></video>
+<p><a id="save" download="Coach-17-Street-Level.mp4" hidden>Save the complete MP4</a></p>
+<div id="chapters"></div>
+<script>
+const el=id=>document.getElementById(id), film=el('film'), msg=el('status'),save=el('save');
+let url;
+el('pick').onchange=async e=>{
+ const files=Array.from(e.target.files).sort((a,b)=>a.name.localeCompare(b.name));
+ if(files.length!==29||files.some((f,i)=>f.name!=='part'+String(i+1).padStart(2,'0')||f.size!==(i<28?11796480:1984682))){
+ msg.textContent='Select part01 through part29 together. Check for missing or incomplete files.';return;}
+ if(url)URL.revokeObjectURL(url);
+ const movie=new Blob(files,{type:'video/mp4'});
+ url=URL.createObjectURL(movie);film.src=url;save.href=url;save.hidden=false;
+ msg.textContent='Ready · 20 minutes';
+};
+for(const [city,time] of [['Minneapolis',520],['Nashville',652],['Los Angeles',724],['Baltimore',844],['Jacksonville',868],['Wilmington',904]]){
+ const b=document.createElement('button');b.textContent=city;b.onclick=()=>{if(url){film.currentTime=time;film.play()}};el('chapters').append(b);
+}
+</script></html>
